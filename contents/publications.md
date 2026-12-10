@@ -6,7 +6,7 @@
 [1] Zongzheng Li, <strong>Liangtian He*</strong>, Jifei Miao, Jun Liu, Liang-Jian Deng. <span style="color:blue;">Stabilized Low-rank Quaternion Matrix Completion with
 Complementary Local and Nonlocal Plug-and-Play Priors for Color Image Inpainting.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Information Sciences</strong>. Submitted. 2026. (SCI 检索，JCR-Q1，中国计算机学会推荐期刊 CCF B 类).
 #### Published
-[25] Qinghua Zhang, Xuesong Yang, <strong>Liangtian He*</strong>, Liang-Jian Deng, Jun Liu. <span style="color:blue;">Pixel-Intensity-Constrained Blind Deconvolution for Binary and Pattern Images.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">IEEE Signal Processing Letters</strong>. In press. 2027. (SCI 检索，JCR-Q2，中国计算机学会推荐期刊 CCF C 类).
+[25] Qinghua Zhang, Xuesong Yang, <strong>Liangtian He*</strong>, Liang-Jian Deng, Jun Liu. <span style="color:blue;">Pixel-Intensity-Constrained Blind Deconvolution for Binary and Pattern Images.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">IEEE Signal Processing Letters</strong>. In press. 2027. DOI: 10.1109/LSP.2026.3763319 (SCI 检索，JCR-Q2，中国计算机学会推荐期刊 CCF C 类).
 
 [24] Chao Wang, Zhe Pan, <strong>Liangtian He</strong>, Jun Liu, Lin Mei, Rongsheng Lin, Hongming Chen, Chuansheng Yang. <span style="color:blue;">Dual-domain Illumination Prior for Low-light Remote Sensing Image Enhancement.</span>  <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Remote Sensing</strong>.  18(16), 2817, 2026. (SCI 检索，JCR-Q1).
 
