@@ -1,7 +1,7 @@
 #### Submitted
 [3] Zhijun Zhang, Zongzheng Li, <strong>Liangtian He*</strong>, Jifei Miao, Jun Liu. <span style="color:blue;">Color Video Inpainting via Low-Rank Quaternion Tensor Completion with Scheduled Spatial and Spatiotemporal Plug-and-Play Priors.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Pattern Recognition</strong>. Submitted. 2026. (SCI 检索，JCR-Q1，中国计算机学会推荐期刊 CCF B 类).
 
-[2] Guangze Shi, <strong>Liangtian He*</strong>, Jifei Miao, Jun Liu, Liang-Jian Deng. <span style="color:blue;">A Boundary-aware Quaternion Framework for Color Image Deblurring under Unknown Boundaries and Incomplete Observations.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Applied Mathematics and Computation</strong>.  Submitted. 2026. (SCI 检索，JCR-Q1，计算与应用数学领域国际权威期刊).
+[2] Guangze Shi, <strong>Liangtian He*</strong>, Jifei Miao, Jun Liu, Liang-Jian Deng. <span style="color:blue;">A Boundary-aware Quaternion Framework for Color Image Deblurring under Unknown Boundaries and Incomplete Observations.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Signal Processing</strong>.  Submitted. 2026. (SCI 检索，JCR-Q2，中国计算机学会推荐期刊 CCF C 类).
 
 [1] Zongzheng Li, <strong>Liangtian He*</strong>, Jifei Miao, Jun Liu, Liang-Jian Deng. <span style="color:blue;">Stabilized Low-rank Quaternion Matrix Completion with
 Complementary Local and Nonlocal Plug-and-Play Priors for Color Image Inpainting.</span> <strong style="font-family: 'Comic Sans MS', 'Comic Sans', cursive; font-weight: normal;">Information Sciences</strong>. Submitted. 2026. (SCI 检索，JCR-Q1，中国计算机学会推荐期刊 CCF B 类).
